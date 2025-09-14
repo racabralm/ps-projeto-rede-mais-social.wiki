@@ -21,4 +21,18 @@ Este cenário descreve o processo pelo qual um voluntário solicita sua afiliaç
     * **Descrição:** Representa o termo de compromisso com as diretrizes da plataforma que o voluntário precisa aceitar para continuar com o processo de afiliação.
 
 ## Protótipo (Sequência de Telas)
-*Aguardando elaboração do protótipo.*
+
+A seguir, a sequência de telas que representa o fluxo de solicitação de afiliação.
+
+**[Clique aqui para acessar o protótipo interativo no Figma](https://www.figma.com/proto/hBw5YiMsCSVOqnkx93MiAj/Rede-Mais-Social---UC002?node-id=0-1&t=HYIrbUCS1OmNUKdT-1)**
+
+---
+
+**Imagens das Telas:**
+
+<img width="1440" height="1024" alt="Tela 1 - Início" src="https://github.com/user-attachments/assets/af5572dc-2f84-49bb-942c-cc3e6d145721" />
+<img width="1440" height="1024" alt="Tela 2 - Identificação" src="https://github.com/user-attachments/assets/b24d8ca1-1332-4efd-b64a-4e06db1b9a7f" />
+<img width="1440" height="1024" alt="Tela 3 - Formulário de Perfil" src="https://github.com/user-attachments/assets/e0aa770d-8d2d-4a4a-81a2-97a385a6a46b" />
+<img width="1440" height="1024" alt="Tela 4 - Termo de Compromisso" src="https://github.com/user-attachments/assets/27b83119-8309-4105-8dfe-61b0a3a28642" />
+<img width="1440" height="1024" alt="Tela 5 - Mensagem de Validação de E-mail" src="https://github.com/user-attachments/assets/7a305fb4-e9da-4767-a84e-6c0c2c2515a0" />
+<img width="1440" height="1024" alt="Tela 6 - Mensagem de Confirmação Final" src="https://github.com/user-attachments/assets/6e3863e1-90df-48b5-bab8-737582c64e57" />
