@@ -9,5 +9,5 @@ Este espaço é dedicado à documentação central do nosso projeto. O objetivo 
 * **[[Planejamento do Desenvolvimento]]**: Detalhes sobre o plano de trabalho e a divisão de tarefas.
 
 * **Cenários de Uso (Casos de Uso)**
-    * [[Cenário UC002|Cenário: UC002 - Solicita Afiliação]]: Documentação do cenário de solicitação de afiliação por um voluntário.
-    * [[Cenário UC003|Cenário: UC003 - Aprova Afiliação]]: Documentação do cenário de aprovação de afiliação pela plataforma.
+    * [[Cenário: UC002 - Solicita Afiliação]]: Documentação do cenário de solicitação de afiliação por um voluntário.
+    * [[Cenário: UC003 - Aprova Afiliação]]: Documentação do cenário de aprovação de afiliação pela plataforma.
