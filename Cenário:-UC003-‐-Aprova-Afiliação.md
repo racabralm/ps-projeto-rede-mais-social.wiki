@@ -7,4 +7,13 @@ Este cenário detalha o processo de aprovação de afiliação realizado por um 
 *Aguardando análise para identificação das classes.*
 
 ## Protótipo (Sequência de Telas)
-*Aguardando elaboração do protótipo.*
+
+A seguir, a sequência de telas que representa o fluxo de solicitação de afiliação.
+
+**[Clique aqui para acessar o protótipo interativo no Figma](COLE-O-SEU-LINK-DO-FIGMA-AQUI)**
+
+---
+
+**Imagens das Telas:**
+
+*Cole aqui as imagens arrastando e soltando os arquivos*
