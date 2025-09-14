@@ -1,4 +1,4 @@
-# Projeto de Software: Rede Mais Social
+# Rede Mais Social
 
 Bem-vindos ao Wiki do projeto **Rede Mais Social**.
 
