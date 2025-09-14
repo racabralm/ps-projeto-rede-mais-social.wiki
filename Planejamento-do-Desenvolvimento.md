@@ -1,5 +1,3 @@
-# Planejamento do Desenvolvimento e Contribuições
-
 Esta página detalha o planejamento das entregas e a contribuição individual de cada membro da equipe.
 
 ## Divisão de Tarefas
