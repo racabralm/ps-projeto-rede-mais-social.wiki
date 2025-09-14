@@ -1,5 +1,3 @@
-# Rede Mais Social
-
 Bem-vindos ao Wiki do projeto **Rede Mais Social**.
 
 Este espaço é dedicado à documentação central do nosso projeto. O objetivo do sistema é criar uma plataforma digital para conectar voluntários, ONGs e pessoas que precisam de ajuda, facilitando o engajamento social.
