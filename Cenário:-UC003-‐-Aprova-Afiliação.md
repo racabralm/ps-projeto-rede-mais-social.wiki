@@ -5,6 +5,9 @@ Este cenário detalha o processo de aprovação de afiliação realizado por um 
 
 ## Lista de Classes Candidatas
 
+* **Voluntario:**
+    * **Descrição:** Representa o candidato que está solicitando a afiliação, podendo ser uma pessoa física ou jurídica. Esta classe armazenará informações de identificação como nome, e-mail, CPF ou CNPJ, endereço e profissão.
+
 * **RepresentanteRedeMaisSocial:**
     * **Descrição:** Representa o usuário da Rede Mais Social que tem permissão para aprovar ou rejeitar afiliações.
 
