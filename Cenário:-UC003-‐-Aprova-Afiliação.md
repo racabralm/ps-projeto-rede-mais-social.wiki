@@ -1,5 +1,3 @@
-# Cenário: UC003 - Aprova Afiliação
-
 **Responsável:** Bruna Maia
 
 ## Descrição do Cenário
