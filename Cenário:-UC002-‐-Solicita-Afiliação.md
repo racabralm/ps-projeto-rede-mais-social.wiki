@@ -1,5 +1,3 @@
-# Cenário: UC002 - Solicita Afiliação
-
 **Responsável:** Rafael Moreira
 
 ## Descrição do Cenário
