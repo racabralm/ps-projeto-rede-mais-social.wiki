@@ -4,7 +4,15 @@
 Este cenário detalha o processo de aprovação de afiliação realizado por um representante da Rede Mais Social. O fluxo principal inclui a busca por candidatos pendentes, análise das informações, aprovação ou rejeição, definição do perfil do voluntário e recomendação de ONGs parceiras.
 
 ## Lista de Classes Candidatas
-*Aguardando análise para identificação das classes.*
+
+* **RepresentanteRedeMaisSocial:**
+    * **Descrição:** Representa o usuário da Rede Mais Social que tem permissão para aprovar ou rejeitar afiliações.
+* **AprovacaoAfiliação:**
+    * **Descrição:** Representa o processo de aprovação ou rejeição de uma solicitação. O sistema muda o status do candidato para "aprovado" ou "rejeitado" e armazena o status, a data e o responsável pela aprovação.
+* **RecomendacaoONG:**
+    * **Descrição:** Esta classe seria responsável por armazenar a lista de ONGs e campanhas recomendadas para um voluntário após a aprovação de sua afiliação.
+* **Voluntario:**
+    * **Descrição:** Após a aprovação, o voluntário recebe login e senha para acesso à plataforma.
 
 ## Protótipo (Sequência de Telas)
 
