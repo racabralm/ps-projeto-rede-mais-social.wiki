@@ -6,8 +6,8 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 
 | Membro da Equipe | Cenário de Responsabilidade | Tarefas |
 | ---------------- | --------------------------- | ------- |
-| **[Nome do Membro 1]** | UC002 - Solicita Afiliação  | - Análise do cenário<br>- Identificação das classes candidatas<br>- Criação do protótipo (sequência de telas) |
-| **[Nome do Membro 2]** | UC003 - Aprova Afiliação    | - Análise do cenário<br>- Identificação das classes candidatas<br>- Criação do protótipo (sequência de telas) |
+| **Rafael Moreira** | UC002 - Solicita Afiliação  | - Análise do cenário<br>- Identificação das classes candidatas<br>- Criação do protótipo (sequência de telas) |
+| **Bruna Maia** | UC003 - Aprova Afiliação    | - Análise do cenário<br>- Identificação das classes candidatas<br>- Criação do protótipo (sequência de telas) |
 
 ## Cronograma de Entregas
 
