@@ -30,9 +30,11 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 **Imagens das Telas:**
 
-<img width="1440" height="1024" alt="Tela 1 - Início" src="https://github.com/user-attachments/assets/af5572dc-2f84-49bb-942c-cc3e6d145721" />
-<img width="1440" height="1024" alt="Tela 2 - Identificação" src="https://github.com/user-attachments/assets/b24d8ca1-1332-4efd-b64a-4e06db1b9a7f" />
-<img width="1440" height="1024" alt="Tela 3 - Formulário de Perfil" src="https://github.com/user-attachments/assets/e0aa770d-8d2d-4a4a-81a2-97a385a6a46b" />
-<img width="1440" height="1024" alt="Tela 4 - Termo de Compromisso" src="https://github.com/user-attachments/assets/27b83119-8309-4105-8dfe-61b0a3a28642" />
-<img width="1440" height="1024" alt="Tela 5 - Mensagem de Validação de E-mail" src="https://github.com/user-attachments/assets/7a305fb4-e9da-4767-a84e-6c0c2c2515a0" />
-<img width="1440" height="1024" alt="Tela 6 - Mensagem de Confirmação Final" src="https://github.com/user-attachments/assets/6e3863e1-90df-48b5-bab8-737582c64e57" />
+<img width="1440" height="1024" alt="Tela 1 - Início " src="https://github.com/user-attachments/assets/6286dd50-a6f6-4ee1-8857-145c70a1a239" />
+<img width="1440" height="1024" alt="Tela 2 - Identificação " src="https://github.com/user-attachments/assets/f9152f9f-6148-48dc-b30a-8d2604e0ce51" />
+<img width="1440" height="1024" alt="Tela 3 - Formulário de Perfil" src="https://github.com/user-attachments/assets/8f994af0-6156-482a-8460-234f6bb494a9" />
+<img width="1440" height="1024" alt="Tela 4 - Termo de Compromisso " src="https://github.com/user-attachments/assets/d5d58734-8a83-4298-9dff-4d6badff8740" />
+<img width="1440" height="1024" alt="Tela 5 - Mensagem de Validação de E-mail" src="https://github.com/user-attachments/assets/81d6c6f4-8f6d-4199-b433-9366cae7b03d" />
+<img width="1440" height="1024" alt="Tela 6 - Mensagem de Confirmação Final" src="https://github.com/user-attachments/assets/c7f14e5b-d2bd-4fdc-b7dc-bde8ccff880e" />
+
+
