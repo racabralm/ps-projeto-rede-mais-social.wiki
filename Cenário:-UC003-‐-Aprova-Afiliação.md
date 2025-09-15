@@ -21,7 +21,7 @@ Este cenário detalha o processo de aprovação de afiliação realizado por um 
 
 A seguir, a sequência de telas que representa o fluxo de solicitação de afiliação.
 
-**[Clique aqui para acessar o protótipo interativo no Figma](https://www.figma.com/design/ysn5RjYUiqY61tcLrg5NhC/Rede-Mais-Social---UC003?node-id=0-1&t=npbYSDedFXyk8j9Q-1)**
+**[Clique aqui para acessar o protótipo interativo no Figma](https://www.figma.com/proto/ysn5RjYUiqY61tcLrg5NhC/Rede-Mais-Social---UC003?node-id=1-2&p=f&t=npbYSDedFXyk8j9Q-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)**
 
 ---
 
