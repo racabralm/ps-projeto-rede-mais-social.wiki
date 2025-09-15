@@ -34,7 +34,7 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 <img width="1440" height="1024" alt="Tela 2 - Identificação " src="https://github.com/user-attachments/assets/f9152f9f-6148-48dc-b30a-8d2604e0ce51" />
 <img width="1440" height="1024" alt="Tela 3 - Formulário de Perfil" src="https://github.com/user-attachments/assets/8f994af0-6156-482a-8460-234f6bb494a9" />
 <img width="1440" height="1024" alt="Tela 4 - Termo de Compromisso " src="https://github.com/user-attachments/assets/d5d58734-8a83-4298-9dff-4d6badff8740" />
-<img width="1440" height="1024" alt="Tela 5 - Mensagem de Validação de E-mail" src="https://github.com/user-attachments/assets/81d6c6f4-8f6d-4199-b433-9366cae7b03d" />
+<img width="1440" height="1024" alt="Tela 5 - Mensagem de Validação de E-mail" src="https://github.com/user-attachments/assets/40cae32b-2496-48f5-a01d-9c84393affd2" />
 <img width="1440" height="1024" alt="Tela 6 - Mensagem de Confirmação Final" src="https://github.com/user-attachments/assets/c7f14e5b-d2bd-4fdc-b7dc-bde8ccff880e" />
 
 
