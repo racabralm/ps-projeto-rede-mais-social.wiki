@@ -16,7 +16,7 @@ Este espaço é dedicado à documentação central do nosso projeto. O objetivo 
 
 | Nome                                            | RA      |
 | ---------------------------------------------------- | -------------------- |
-| Bruna Amorim Maia | 333 |
+| Bruna Amorim Maia | 10431883|
 | Rafael Araujo Cabral Moreira|  10441919                    |
 
 Turma: 04N
