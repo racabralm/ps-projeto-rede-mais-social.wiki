@@ -6,16 +6,16 @@ Este cenário detalha o processo de aprovação de afiliação realizado por um 
 ## Lista de Classes Candidatas
 
 * **RepresentanteRedeMaisSocial:**
-    * **Descrição:** Representa o usuário da Rede Mais Social que tem permissão para aprovar ou rejeitar afiliações. Esta classe deve ter atributos como nome, e-mail e as credenciais de login para a plataforma.
+    * **Descrição:** Representa o usuário da Rede Mais Social que tem permissão para aprovar ou rejeitar afiliações. Esta classe tem atributos como nome, e-mail e as credenciais de login para a plataforma.
 
 * **AprovacaoAfiliação:**
-    * **Descrição:** Representa o processo de aprovação ou rejeição de uma solicitação. O sistema muda o status de "Aguardando Aprovação" para "aprovado" ou "rejeitado" e armazena o status e a data. Esta classe terá um atributo para o status (por exemplo, "Aprovado", "Rejeitado") e uma relação com a classe `SolicitacaoAfiliação` para registrar o histórico de cada processo.
+    * **Descrição:** Representa o processo de aprovação ou rejeição de uma solicitação. O sistema muda o status de "Aguardando Aprovação" para "Aprovado" ou "Rejeitado" e armazena o status e a data. Esta classe tem um atributo para o status (por exemplo, "Aprovado", "Rejeitado") e uma relação com a classe `SolicitacaoAfiliação` para registrar o histórico de cada processo.
 
 * **RecomendacaoONG:**
-    * **Descrição:** Esta classe seria responsável por armazenar a lista de ONGs e campanhas recomendadas para um voluntário após a aprovação de sua afiliação. Ela teria uma relação com as classes `Voluntario` e `ONG`
+    * **Descrição:** Esta classe é responsável por armazenar a lista de ONGs e campanhas recomendadas para um voluntário após a aprovação de sua afiliação. Ela se relaciona com as classes `Voluntario` e `ONG`
 
 * **ONG:**
-    * **Descrição:** Representa as Organizações Não Governamentais parceiras da Rede Mais Social. Essa classe pode conter informações como nome, descrição, capacidade e necessidades.
+    * **Descrição:** Representa as Organizações Não Governamentais parceiras da Rede Mais Social. Essa classe contêm informações como nome, descrição, capacidade e necessidades.
 
 ## Protótipo (Sequência de Telas)
 
