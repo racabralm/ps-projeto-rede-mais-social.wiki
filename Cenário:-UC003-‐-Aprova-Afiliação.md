@@ -26,5 +26,19 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 ---
 
 **Imagens das Telas:**
+<img width="1440" height="1024" alt="Tela 1 - Página de Login do Representante" src="https://github.com/user-attachments/assets/93a2ed28-6335-42fe-828a-02ddd8e1a375" />
 
-*Cole aqui as imagens arrastando e soltando os arquivos*
+<img width="1495" height="1024" alt="Tela 2 - Candidatos Pendentes" src="https://github.com/user-attachments/assets/ca658985-74ec-485a-b7d0-be242b70ca7d" />
+
+<img width="1440" height="1024" alt="Tela 3 - Detalhes e Análise do Candidato" src="https://github.com/user-attachments/assets/4fd209ca-05a0-4d69-9393-ae50f914ec85" />
+
+
+<img width="1440" height="1024" alt="Tela 4 - Confirmação de Aprovação" src="https://github.com/user-attachments/assets/cae181bf-357a-44aa-a9f6-e78e8461d95c" />
+
+<img width="1440" height="1024" alt="Tela 5 - Motivo da Rejeição de Candidato" src="https://github.com/user-attachments/assets/09b235a2-6932-41b7-a472-0a81bdad7dc4" />
+
+<img width="1440" height="1024" alt="Tela 6 - Rejeição de Candidato" src="https://github.com/user-attachments/assets/7355c111-d4ef-442e-8621-9e8ec57fd184" />
+
+<img width="1440" height="1024" alt="Tela 7 - Recomendação de ONGs" src="https://github.com/user-attachments/assets/4e086fe2-bf19-4502-823b-2d56f2d0133c" />
+
+<img width="1440" height="1024" alt="Tela 8 - Confirmação de Recomendação" src="https://github.com/user-attachments/assets/94c41bfc-b993-4a63-bba0-6af540f8af35" />
