@@ -42,3 +42,5 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 <img width="1440" height="1024" alt="Tela 7 - Recomendação de ONGs" src="https://github.com/user-attachments/assets/4e086fe2-bf19-4502-823b-2d56f2d0133c" />
 
 <img width="1440" height="1024" alt="Tela 8 - Confirmação de Recomendação" src="https://github.com/user-attachments/assets/94c41bfc-b993-4a63-bba0-6af540f8af35" />
+
+## Diagrama de Classes do Cenário
