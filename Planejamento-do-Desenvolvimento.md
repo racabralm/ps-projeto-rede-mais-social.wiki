@@ -9,7 +9,7 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 
 ## Cronograma de Entregas
 
-| Atividade                                            | Data de Entrega      |
-| ---------------------------------------------------- | -------------------- |
-| Protótipo e Lista de Classes Candidatas Identificadas| 15 de setembro de 2025 |
-| *[Adicionar próximas entregas aqui]* |                      |
+| Entrega | Atividade | Data de Entrega | 
+| - | - | - |
+| 1 | Protótipo e Lista de Classes Candidatas Identificadas | 15 de setembro de 2025 |
+| 2 | Diagrama de Classes de Domínio | 23 de setembro de 2025 |
