@@ -44,3 +44,6 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 <img width="1440" height="1024" alt="Tela 8 - Confirmação de Recomendação" src="https://github.com/user-attachments/assets/94c41bfc-b993-4a63-bba0-6af540f8af35" />
 
 ## Diagrama de Classes do Cenário
+
+![DiagramaClasses](https://github.com/user-attachments/assets/d6daf4be-4a2c-4df4-a6cb-5a4d10b560c1)
+
