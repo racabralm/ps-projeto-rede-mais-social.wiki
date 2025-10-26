@@ -72,7 +72,8 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 **Observação:** Substituição da imagem por versão em melhor resolução
 
 ## Diagrama de Sequência 
-<img width="3232" height="1394" alt="RMS_UC003 drawio (1)" src="https://github.com/user-attachments/assets/da295641-5ebc-44e4-96a0-5ad5a417d034" />
+
+<img width="1919" height="832" alt="Captura de tela 2025-10-26 190851" src="https://github.com/user-attachments/assets/0eb22401-18a9-492a-96ab-d239b65a69ac" />
 
 **Observação:** Substituição da imagem por versão em melhor resolução
 
