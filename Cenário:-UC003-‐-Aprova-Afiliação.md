@@ -3,19 +3,37 @@
 ## Descrição do Cenário
 Este cenário detalha o processo de aprovação de afiliação realizado por um representante da Rede Mais Social. O fluxo principal inclui a busca por candidatos pendentes, análise das informações, aprovação ou rejeição, definição do perfil do voluntário e recomendação de ONGs parceiras.
 
-## Lista de Classes Candidatas
+## Lista de Classes Candidatas (Revisada)
 
-* **RepresentanteRedeMaisSocial:**
-    * **Descrição:** Representa o usuário da Rede Mais Social que tem permissão para aprovar ou rejeitar afiliações. Esta classe tem atributos como nome, e-mail e as credenciais de login para a plataforma.
+* **RepresentanteRMS:**
+    * **Descrição:** Representa o usuário da Rede Mais Social responsável por avaliar solicitações de afiliação e emitir recomendações de ONGs. Possui nome e e-mail como principais atributos.
 
-* **AprovacaoAfiliação:**
-    * **Descrição:** Representa o processo de aprovação ou rejeição de uma solicitação. O sistema muda o status de "Aguardando Aprovação" para "Aprovado" ou "Rejeitado" e armazena o status e a data. Esta classe tem um atributo para o status (por exemplo, "Aprovado", "Rejeitado") e uma relação com a classe `SolicitacaoAfiliação` para registrar o histórico de cada processo.
+* **Solicitacao:**
+    * **Descrição:** Representa o pedido de afiliação feito por um voluntário. Armazena o status e a data da solicitação. É avaliada pelo RepresentanteRMS.
 
-* **RecomendacaoONG:**
-    * **Descrição:** Esta classe é responsável por armazenar a lista de ONGs e campanhas recomendadas para um voluntário após a aprovação de sua afiliação. Ela se relaciona com as classes `Voluntario` e `ONG`
+* **Recomendacao:**
+    * **Descrição:** Representa a recomendação feita pelo RepresentanteRMS após a avaliação de uma solicitação. Indica a data da recomendação e referencia a ONG sugerida.
+
+* **Voluntario:**
+    * **Descrição:** Representa o indivíduo cadastrado no sistema, podendo ser Pessoa Física ou Pessoa Jurídica. Armazena dados pessoais e de contato.
+
+* **PessoaFisica:**
+    * **Descrição:** Subclasse de Voluntario. Representa indivíduos com CPF, senha e data de criação. Pode representar uma Pessoa Jurídica.
+
+* **PessoaJuridica:**
+    * **Descrição:** Subclasse de Voluntario. Representa entidades com CNPJ, senha e data de criação. Pode ser representada por uma Pessoa Física.
 
 * **ONG:**
-    * **Descrição:** Representa as Organizações Não Governamentais parceiras da Rede Mais Social. Essa classe contêm informações como nome, descrição, capacidade e necessidades.
+    * **Descrição:** Representa organizações parceiras cadastradas na plataforma. Armazena nome, descrição, capacidade e necessidades.
+
+* **Campanha:**
+    * **Descrição:** Representa campanhas promovidas por ONGs. Contém informações como nome, descrição, período e local.
+
+* **Vaga:**
+    * **Descrição:** Representa uma oportunidade de trabalho ou voluntariado dentro de uma campanha. Possui título, descrição e requisitos.
+
+* **PerfilVaga:**
+    * **Descrição:** Define o perfil ideal de um candidato à vaga, listando as habilidades e interesses requeridos.
 
 ## Protótipo (Sequência de Telas)
 
