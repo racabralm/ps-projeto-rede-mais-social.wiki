@@ -49,6 +49,7 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 ## Diagrama de Classes do Cenário (Revisado)
 
+<img width="1257" height="719" alt="image" src="https://github.com/user-attachments/assets/371ddf11-e1d4-47c3-9c2f-223df9877f4d" />
 
 
 ## Diagrama de Sequência 
@@ -63,3 +64,4 @@ Drawio: https://drive.google.com/file/d/184wqt1cmnGoTrWAToMy9prLuz89LokNQ/view?u
 
 ## Diagrama de Classes de Projeto
 
+<img width="1257" height="719" alt="image" src="https://github.com/user-attachments/assets/5a705406-a072-4850-b76a-99efddb25203" />
