@@ -85,6 +85,6 @@ Drawio: https://drive.google.com/file/d/184wqt1cmnGoTrWAToMy9prLuz89LokNQ/view?u
 
 ## Diagrama de Classes de Projeto
 
-<img width="2500" height="920" alt="Captura de tela 2025-10-26 202655" src="https://github.com/user-attachments/assets/0bed2304-6609-40b1-bdbe-8475275e1f30" />
+<img width="10000" height="920" alt="Captura de tela 2025-10-26 202655" src="https://github.com/user-attachments/assets/0bed2304-6609-40b1-bdbe-8475275e1f30" />
 
 **Observação:** Substituição da imagem por versão em melhor resolução
