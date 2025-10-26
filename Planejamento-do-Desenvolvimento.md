@@ -13,3 +13,4 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 |---|---|---|:---:|
 | 1 | Protótipo e Lista de Classes Candidatas Identificadas | 15 de setembro de 2025 | ✅ |
 | 2 | Diagrama de Classes de Domínio | 23 de setembro de 2025 | ✅ |
+| 3 | Diagrama de Sequencia e Diagrama de Classes de Projeto | 25 de outubro de 2025 | ✅ |
