@@ -3,22 +3,32 @@
 ## Descrição do Cenário
 Este cenário descreve o processo pelo qual um voluntário solicita sua afiliação à plataforma da Rede Mais Social. O fluxo principal envolve o candidato informar e-mail e CPF/CNPJ, preencher formulários de identificação e perfil, aceitar os termos de compromisso e validar seu e-mail.
 
-## Lista de Classes Candidatas
+### Lista de Classes Candidatas (Revisada)
 
-* **Voluntario:**
-    * **Descrição:** Representa o candidato que está solicitando a afiliação, podendo ser uma pessoa física ou jurídica. Esta classe armazenará informações de identificação como nome, e-mail, CPF ou CNPJ, endereço e profissão.
-
-* **SolicitacaoAfiliação:**
-    * **Descrição:** Representa o processo de solicitação em si. Esta classe guardaria o estado (status) atual da solicitação, como "Aguardando Validação", "Aguardando Aprovação" ou "Bloqueado". Ela se relaciona diretamente com um `Voluntario`.
-
-* **PerfilVoluntario:**
-    * **Descrição:** Armazena as informações sobre o perfil, habilidades e interesses do voluntário. É uma classe separada para manter estes dados organizados e associados ao `Voluntario`.
-
+* **Entidade:**
+    * **Descrição:** Classe abstrata que representa a generalização de Pessoa Física ou Jurídica. Armazena atributos comuns.
+* **PessoaFisica:**
+    * **Descrição:** Subclasse de Entidade. Representa um indivíduo, armazenando dados como CPF, nome e data de nascimento.
+* **PessoaJuridica:**
+    * **Descrição:** Subclasse de Entidade. Representa uma organização, armazenando dados como CNPJ e razão social.
+* **Candidato:**
+    * **Descrição:** Representa o interessado em se afiliar. Mantém o status do processo e se refere a uma `Entidade` (Pessoa Física ou Jurídica).
+* **Afiliacao:**
+    * **Descrição:** Representa o processo de afiliação associado a um `Candidato`. Guarda o status geral da afiliação (ex: "Aguardando Validação", "Aguardando Aprovação"). Contém o registro do aceite do termo.
+* **Perfil:**
+    * **Descrição:** Representa o perfil do `Candidato`, agrupando suas Habilidades e Interesses.
+* **Habilidade:**
+    * **Descrição:** Representa uma habilidade específica declarada pelo `Candidato` em seu `Perfil`.
+* **Interesse:**
+    * **Descrição:** Representa uma área de interesse declarada pelo `Candidato` em seu `Perfil`.
+* **Termo:**
+    * **Descrição:** Representa o documento (versão e texto) do termo de compromisso que precisa ser aceito.
+* **AceiteTermo:**
+    * **Descrição:** Registra o ato do `Candidato` aceitar um `Termo` específico durante o processo de `Afiliacao`. Guarda data e status do aceite. É composto por Itens de Termo.
+* **ItemTermo:**
+    * **Descrição:** Representa um item específico (cláusula, seção) dentro do `Termo` que foi objeto do `AceiteTermo`. *(Detalhes a refinar se necessário)*.
 * **Certidao:**
-    * **Descrição:** Representa as certidões negativas de probidade administrativa e ineligibilidade que são exigidas para voluntários que são pessoas jurídicas (CNPJ).
-
-* **TermoDeCompromisso:**
-    * **Descrição:** Representa o termo de compromisso com as diretrizes da plataforma que o voluntário precisa aceitar para continuar com o processo de afiliação.
+    * **Descrição:** Representa as certidões negativas que são exigidas para candidatos do tipo `PessoaJuridica`.
 
 ## Protótipo (Sequência de Telas)
 
