@@ -56,7 +56,9 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 <img width="3232" height="1394" alt="RMS_UC003 drawio" src="https://github.com/user-attachments/assets/fada96d5-2460-4602-a058-aa2cf68a285d" />
 
 **Link do Diagrama de Sequência**
+
 Imagem: https://drive.google.com/file/d/1e0O2q-IhJXYaHYSofGB029DkrrZdfVtb/view?usp=sharing
+
 Drawio: https://drive.google.com/file/d/184wqt1cmnGoTrWAToMy9prLuz89LokNQ/view?usp=drive_link
 
 ## Diagrama de Classes de Projeto
