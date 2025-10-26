@@ -49,8 +49,9 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 ## Diagrama de Classes do Cenário (Revisado)
 
-<img width="2162" height="1104" alt="DiagramaClasses" src="https://github.com/user-attachments/assets/53ebcfb9-52b7-439e-84f7-4ca5cc94649c" />
-**Obs:** Substituição da imagem por versão em melhor resolução
+<img width="1210" height="673" alt="Captura de tela 2025-10-26 170142" src="https://github.com/user-attachments/assets/8c5a27a4-9085-44cb-b5c3-6d9108c146c3" />
+
+**Observação:** Substituição da imagem por versão em melhor resolução
 
 ## Diagrama de Sequência 
 
