@@ -43,3 +43,14 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 <img width="850" height="500" alt="DiagramaUC002" src="https://github.com/user-attachments/assets/091d959a-caf2-4a0b-b1e2-70ba778ad142" />
 
+## Diagrama de Classes do Cenário (V2)
+
+<img width="850" height="570" alt="Screenshot 2025-10-25 at 10 09 29 PM" src="https://github.com/user-attachments/assets/a3dff83a-64d6-422f-9184-73952405186b" />
+
+## Diagrama de Sequência 
+
+<img width="1206" height="570" alt="Screenshot 2025-10-25 at 10 10 57 PM" src="https://github.com/user-attachments/assets/85449800-4e95-4210-a3ac-b73b346387ac" />
+
+## Diagrama de Classes de Projeto
+
+<img width="838" height="565" alt="Screenshot 2025-10-25 at 10 12 11 PM" src="https://github.com/user-attachments/assets/af66f546-542e-4ebc-9122-760964fb6d3a" />
