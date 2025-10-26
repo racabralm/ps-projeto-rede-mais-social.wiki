@@ -87,4 +87,14 @@ Drawio: https://drive.google.com/file/d/184wqt1cmnGoTrWAToMy9prLuz89LokNQ/view?u
 
 <img width="10000" height="920" alt="Captura de tela 2025-10-26 202655" src="https://github.com/user-attachments/assets/0bed2304-6609-40b1-bdbe-8475275e1f30" />
 
+<img width="2014" height="1088" alt="Diagrama de Classes de Projeto UC003 drawio" src="https://github.com/user-attachments/assets/62f109b2-9861-41c3-8c04-6544a86d3b3d" />
+
+<img width="2014" height="1088" alt="Diagrama de Classes de Projeto UC003 drawio" src="https://github.com/user-attachments/assets/0a0d4b9c-b751-4afb-84bc-6cab3eb98e68" />
+
 **Observação:** Substituição da imagem por versão em melhor resolução
+
+**Link do Diagrama de Classes de Projeto**
+
+Imagem: https://drive.google.com/file/d/1XBEAwMYV2bvkD_ESHtnc9BvuFnFkZTzL/view?usp=drive_link
+
+Drawio: https://drive.google.com/file/d/1TA-Mdpdg1kzJouKicSAGQIATbeNe1ZvY/view?usp=drive_link
