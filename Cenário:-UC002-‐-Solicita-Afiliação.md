@@ -3,7 +3,7 @@
 ## Descrição do Cenário
 Este cenário descreve o processo pelo qual um voluntário solicita sua afiliação à plataforma da Rede Mais Social. O fluxo principal envolve o candidato informar e-mail e CPF/CNPJ, preencher formulários de identificação e perfil, aceitar os termos de compromisso e validar seu e-mail.
 
-### Lista de Classes Candidatas (Revisada)
+## Lista de Classes Candidatas (Revisada)
 
 * **Entidade:**
     * **Descrição:** Classe abstrata que representa a generalização de Pessoa Física ou Jurídica. Armazena atributos comuns.
