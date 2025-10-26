@@ -69,28 +69,11 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 <img width="1210" height="673" alt="Captura de tela 2025-10-26 170142" src="https://github.com/user-attachments/assets/8c5a27a4-9085-44cb-b5c3-6d9108c146c3" />
 
-**Observação:** Substituição da imagem por versão em melhor resolução
-
 ## Diagrama de Sequência 
 
-<img width="1919" height="832" alt="Captura de tela 2025-10-26 190851" src="https://github.com/user-attachments/assets/0eb22401-18a9-492a-96ab-d239b65a69ac" />
-
-**Observação:** Substituição da imagem por versão em melhor resolução
-
-**Link do Diagrama de Sequência**
-
-Imagem: https://drive.google.com/file/d/1e0O2q-IhJXYaHYSofGB029DkrrZdfVtb/view?usp=sharing
-
-Drawio: https://drive.google.com/file/d/184wqt1cmnGoTrWAToMy9prLuz89LokNQ/view?usp=drive_link
+<img width="1370" height="589" alt="Screenshot 2025-10-26 at 8 42 50 PM" src="https://github.com/user-attachments/assets/892d3910-20ba-4f8c-b142-750208a40283" />
+Caso dificuldade ao vizualizar com clareza, por favor acesse a imagem [aqui](https://drive.google.com/file/d/1Yc7iHQanX2YcEueKGWK7zPFNcrApYdHw/view?usp=sharing) .
 
 ## Diagrama de Classes de Projeto
 
-<img width="10000" height="920" alt="Captura de tela 2025-10-26 202655" src="https://github.com/user-attachments/assets/0bed2304-6609-40b1-bdbe-8475275e1f30" />
-
-**Observação:** Substituição da imagem por versão em melhor resolução
-
-**Link do Diagrama de Classes de Projeto**
-
-Imagem: https://drive.google.com/file/d/1XBEAwMYV2bvkD_ESHtnc9BvuFnFkZTzL/view?usp=drive_link
-
-Drawio: https://drive.google.com/file/d/1TA-Mdpdg1kzJouKicSAGQIATbeNe1ZvY/view?usp=drive_link
+<img width="1185" height="648" alt="Screenshot 2025-10-26 at 8 42 27 PM" src="https://github.com/user-attachments/assets/a828df4f-8931-4d7a-b1e5-ae76a5e700e3" />
