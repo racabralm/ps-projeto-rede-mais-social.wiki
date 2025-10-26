@@ -45,6 +45,17 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 ## Diagrama de Classes do Cenário
 
-**Versão 1:**
 ![DiagramaClasses](https://github.com/user-attachments/assets/d6daf4be-4a2c-4df4-a6cb-5a4d10b560c1)
+
+## Diagrama de Classes do Cenário (Revisado)
+
+
+
+## Diagrama de Sequência 
+
+<img width="3232" height="1936" alt="RMS_UC003 drawio" src="https://github.com/user-attachments/assets/73042b36-3283-4835-b4c1-1a6d4a5f60b3" />
+
+Link do Diagrama de Sequência: https://drive.google.com/file/d/1e0O2q-IhJXYaHYSofGB029DkrrZdfVtb/view?usp=sharing
+
+## Diagrama de Classes de Projeto
 
