@@ -80,3 +80,124 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 ## Modelo Entidade Relacionamento
 
 <img width="1368" height="881" alt="MER_DER - UC003 drawio" src="https://github.com/user-attachments/assets/20d58fea-afe7-4c37-b573-7a92f7fe82c7" />
+
+## Script de Construção do Banco de dados
+
+```sql
+-- Script de Construção do Banco de dados correspondente ao MER UC003
+-- Sintax de PostgreSQL
+
+-- Tabelas da hierarquia de Pessoa (são necessárias para Voluntario)
+CREATE TABLE pessoaFisica (
+    id SERIAL PRIMARY KEY,
+    cpf VARCHAR(14) UNIQUE NOT NULL,
+    senha_hash VARCHAR(255),
+    data_criacao DATE DEFAULT CURRENT_DATE,
+    ativo BOOLEAN DEFAULT TRUE
+);
+
+CREATE TABLE pessoaJuridica (
+    id SERIAL PRIMARY KEY,
+    cnpj VARCHAR(18) UNIQUE NOT NULL,
+    senha_hash VARCHAR(255), -- idem senha_hash
+    data_criacao DATE DEFAULT CURRENT_DATE,
+    ativo BOOLEAN DEFAULT TRUE
+);
+
+-- Tabela Voluntario (liga-se a PessoaFisica OU PessoaJuridica)
+CREATE TABLE Voluntario (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    email VARCHAR(255) UNIQUE, -- email do voluntário é único
+    endereco VARCHAR(255),
+    profissao VARCHAR(100),
+    sexo CHAR(1),
+    data_nascimento DATE,
+    pessoa_fisica_id INT UNIQUE, -- FK opcional e única
+    pessoa_juridica_id INT UNIQUE, -- FK opcional e única
+    CONSTRAINT chk_voluntario_tipo_pessoa CHECK (
+        (pessoa_fisica_id IS NOT NULL AND pessoa_juridica_id IS NULL) OR
+        (pessoa_fisica_id IS NULL AND pessoa_juridica_id IS NOT NULL) OR
+        -- permite Voluntario sem link direto, se a ligação for apenas conceitual no MER
+        (pessoa_fisica_id IS NULL AND pessoa_juridica_id IS NULL)
+    ),
+    FOREIGN KEY (pessoa_fisica_id) REFERENCES pessoaFisica(id),
+    FOREIGN KEY (pessoa_juridica_id) REFERENCES pessoaJuridica(id)
+);
+
+-- Tabela RepresentanteRMS
+CREATE TABLE RepresentanteRMS (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL, -- email deve ser unico e obrigatorio
+    senha_hash VARCHAR(255) NOT NULL
+);
+
+-- Tabela Solicitacao
+CREATE TABLE Solicitacao (
+    id SERIAL PRIMARY KEY,
+    status VARCHAR(50) NOT NULL,
+    data_solicitacao DATE NOT NULL,
+    voluntario_id INT NOT NULL, -- FK obrigatória para Voluntario (N:1)
+    representante_avaliador_id INT, -- FK opcional para RepresentanteRMS (N:1)
+    FOREIGN KEY (voluntario_id) REFERENCES Voluntario(id),
+    FOREIGN KEY (representante_avaliador_id) REFERENCES RepresentanteRMS(id)
+);
+
+-- Tabela Recomendacao
+CREATE TABLE Recomendacao (
+    id SERIAL PRIMARY KEY,
+    data_recomendacao DATE NOT NULL,
+    representante_rms_id INT NOT NULL, -- FK obrigatória para RepresentanteRMS (N:1)
+    voluntario_id INT NOT NULL, -- FK obrigatória para Voluntario (N:1)
+    FOREIGN KEY (representante_rms_id) REFERENCES RepresentanteRMS(id),
+    FOREIGN KEY (voluntario_id) REFERENCES Voluntario(id)
+);
+
+-- Tabela ONG
+CREATE TABLE ONG (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    descricao TEXT,
+    capacidade VARCHAR(255),
+    necessidades TEXT
+);
+
+-- Tabela Associativa para Recomendacao <-> ONG (N:N)
+CREATE TABLE Recomendacao_ONG (
+    recomendacao_id INT NOT NULL,
+    ong_id INT NOT NULL,
+    PRIMARY KEY (recomendacao_id, ong_id), -- chave primária composta
+    FOREIGN KEY (recomendacao_id) REFERENCES Recomendacao(id) ON DELETE CASCADE, -- se a recomendação some, o link some
+    FOREIGN KEY (ong_id) REFERENCES ONG(id) ON DELETE CASCADE -- se a ONG some, o link some
+);
+
+-- Tabela Campanha (ligada a ONG)
+CREATE TABLE Campanha (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    descricao TEXT,
+    periodo VARCHAR(100),
+    local VARCHAR(255),
+    ong_id INT NOT NULL, -- FK obrigatória para ONG (N:1)
+    FOREIGN KEY (ong_id) REFERENCES ONG(id) ON DELETE CASCADE -- campanhas somem se a ONG for deletada
+);
+
+-- Tabela Vaga (ligada a Campanha)
+CREATE TABLE Vaga (
+    id SERIAL PRIMARY KEY,
+    titulo VARCHAR(255) NOT NULL,
+    descricao TEXT,
+    requisitos TEXT,
+    campanha_id INT NOT NULL, -- FK obrigatória para Campanha (N:1)
+    FOREIGN KEY (campanha_id) REFERENCES Campanha(id) ON DELETE CASCADE -- vagas somem se a campanha for deletada
+);
+
+-- Tabela perfilVaga (ligada a Vaga)
+CREATE TABLE perfilVaga (
+    id SERIAL PRIMARY KEY,
+    habilidades_req TEXT,
+    interesses_req TEXT,
+    vaga_id INT NOT NULL UNIQUE, -- FK obrigatória e única (relação 1:1)
+    FOREIGN KEY (vaga_id) REFERENCES Vaga(id) ON DELETE CASCADE -- perfil some se a Vaga for deletada
+);
