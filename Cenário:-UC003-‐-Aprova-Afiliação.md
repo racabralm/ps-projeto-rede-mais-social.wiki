@@ -77,3 +77,7 @@ Caso dificuldade ao vizualizar com clareza, por favor acesse a imagem [aqui](htt
 ## Diagrama de Classes de Projeto
 
 <img width="1185" height="648" alt="Screenshot 2025-10-26 at 8 42 27 PM" src="https://github.com/user-attachments/assets/a828df4f-8931-4d7a-b1e5-ae76a5e700e3" />
+
+## Modelo Entidade Relacionamento
+
+<img width="1368" height="881" alt="MER_DER - UC003 drawio" src="https://github.com/user-attachments/assets/20d58fea-afe7-4c37-b573-7a92f7fe82c7" />
