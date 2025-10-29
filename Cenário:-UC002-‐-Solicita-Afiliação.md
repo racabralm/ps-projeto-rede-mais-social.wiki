@@ -67,4 +67,116 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 ## Modelo Entidade Relacionamento
 
+
 <img width="1348" height="923" alt="MER_DER - UC002 drawio (1)" src="https://github.com/user-attachments/assets/f1cf9364-56f1-472d-a7b6-2acbec6b778d" />
+
+## Script de Construção do Banco de dados
+
+```sql
+-- Script de Construção do Banco de dados correspondente ao MER UC002
+-- Sintax de PostgreSQL
+
+-- Tabela para PessoaFisica (baseado na hierarquia)
+CREATE TABLE PessoaFisica (
+    id SERIAL PRIMARY KEY,
+    cpf VARCHAR(14) UNIQUE NOT NULL, -- CPF deve ser unico e obrigatorio
+    nome VARCHAR(255) NOT NULL,
+    data_nascimento DATE,
+    sexo CHAR(1)
+);
+
+-- Tabela para PessoaJuridica (baseado na hierarquia)
+CREATE TABLE PessoaJuridica (
+    id SERIAL PRIMARY KEY,
+    cnpj VARCHAR(18) UNIQUE NOT NULL, -- CNPJ deve ser unico e obrigatorio
+    razao_social VARCHAR(255) NOT NULL
+);
+
+-- Tabela Candidato (liga-se a PessoaFisica OU PessoaJuridica)
+CREATE TABLE Candidato (
+    id SERIAL PRIMARY KEY,
+    data DATE NOT NULL DEFAULT CURRENT_DATE, -- data da candidatura, default hoje
+    status VARCHAR(50) NOT NULL,
+    pessoa_fisica_id INT UNIQUE, -- chave estrangeira opcional, mas unica se preenchida
+    pessoa_juridica_id INT UNIQUE, -- chave estrangeira opcional, mas unica se preenchida
+    -- restrição para garantir que apenas um ID de pessoa seja preenchido
+    CONSTRAINT chk_tipo_pessoa CHECK (
+        (pessoa_fisica_id IS NOT NULL AND pessoa_juridica_id IS NULL) OR
+        (pessoa_fisica_id IS NULL AND pessoa_juridica_id IS NOT NULL)
+    ),
+    FOREIGN KEY (pessoa_fisica_id) REFERENCES PessoaFisica(id),
+    FOREIGN KEY (pessoa_juridica_id) REFERENCES PessoaJuridica(id)
+);
+
+-- Tabela Afiliacao (ligada ao Candidato)
+CREATE TABLE Afiliacao (
+    id SERIAL PRIMARY KEY,
+    data DATE NOT NULL DEFAULT CURRENT_DATE,
+    status VARCHAR(50) NOT NULL,
+    candidato_id INT NOT NULL UNIQUE, -- uma afiliacao por candidato (1:1)
+    FOREIGN KEY (candidato_id) REFERENCES Candidato(id)
+);
+
+-- Tabela Perfil (ligado ao Candidato)
+CREATE TABLE Perfil (
+    id SERIAL PRIMARY KEY,
+    descricao TEXT,
+    candidato_id INT NOT NULL UNIQUE, -- em perfil por candidato (1:1)
+    FOREIGN KEY (candidato_id) REFERENCES Candidato(id)
+);
+
+-- Tabela Habilidade (ligada ao Perfil)
+CREATE TABLE Habilidade (
+    id SERIAL PRIMARY KEY,
+    data DATE, -- pode ser data de aquisicao/registro?
+    status VARCHAR(50), -- status da habilidade
+    nome_habilidade VARCHAR(100) NOT NULL, -- Anome para a habilidade
+    perfil_id INT NOT NULL,
+    FOREIGN KEY (perfil_id) REFERENCES Perfil(id) ON DELETE CASCADE -- se o perfil for deletado, as habilidades somem
+);
+
+-- Tabela Interesse (ligada ao Perfil)
+CREATE TABLE Interesse (
+    id SERIAL PRIMARY KEY,
+    data DATE, -- data de registro
+    status VARCHAR(50), -- tatus do interesse
+    nome_interesse VARCHAR(100) NOT NULL, -- nome para o interesse
+    perfil_id INT NOT NULL,
+    FOREIGN KEY (perfil_id) REFERENCES Perfil(id) ON DELETE CASCADE -- se o perfil for deletado, os interesses somem
+);
+
+-- Tabela Termo
+CREATE TABLE Termo (
+    id SERIAL PRIMARY KEY,
+    versao VARCHAR(20) NOT NULL,
+    texto TEXT NOT NULL,
+    creation_date_time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP -- data/hora da criação do termo
+);
+
+-- Tabela AceiteTermo (ligada a Afiliacao e Termo)
+CREATE TABLE AceiteTermo (
+    id SERIAL PRIMARY KEY,
+    data DATE NOT NULL DEFAULT CURRENT_DATE,
+    status VARCHAR(50) NOT NULL,
+    afiliacao_id INT NOT NULL UNIQUE, -- um aceite por afiliacao (1:0..1)
+    termo_id INT NOT NULL,
+    FOREIGN KEY (afiliacao_id) REFERENCES Afiliacao(id),
+    FOREIGN KEY (termo_id) REFERENCES Termo(id)
+);
+
+-- Tabela ItemTermo (ligada ao AceiteTermo)
+CREATE TABLE ItemTermo (
+    id SERIAL PRIMARY KEY,
+    aceite_termo_id INT NOT NULL,
+    descricao_item TEXT, -- exemplo de coluna adicional
+    FOREIGN KEY (aceite_termo_id) REFERENCES AceiteTermo(id) ON DELETE CASCADE -- itens somem se o aceite for deletado
+);
+
+-- Tabela Certidao (ligada a PessoaJuridica)
+CREATE TABLE Certidao (
+    id SERIAL PRIMARY KEY,
+    tipo VARCHAR(100) NOT NULL,
+    arquivo BYTEA, -- tipo BYTEA no PostgreSQL para BLOB
+    pessoa_juridica_id INT NOT NULL,
+    FOREIGN KEY (pessoa_juridica_id) REFERENCES PessoaJuridica(id)
+);
