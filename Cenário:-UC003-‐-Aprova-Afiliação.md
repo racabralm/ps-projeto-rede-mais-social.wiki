@@ -72,7 +72,6 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 ## Diagrama de Sequência 
 
 <img width="1370" height="589" alt="Screenshot 2025-10-26 at 8 42 50 PM" src="https://github.com/user-attachments/assets/892d3910-20ba-4f8c-b142-750208a40283" />
-Caso dificuldade ao vizualizar com clareza, por favor acesse a imagem [aqui](https://drive.google.com/file/d/1Yc7iHQanX2YcEueKGWK7zPFNcrApYdHw/view?usp=sharing) .
 
 ## Diagrama de Classes de Projeto
 
