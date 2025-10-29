@@ -65,6 +65,6 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 
 <img width="838" height="565" alt="Screenshot 2025-10-25 at 10 12 11 PM" src="https://github.com/user-attachments/assets/af66f546-542e-4ebc-9122-760964fb6d3a" />
 
-Modelo Entidade Relacionamento
+## Modelo Entidade Relacionamento
 
 <img width="1348" height="923" alt="MER_DER - UC002 drawio (1)" src="https://github.com/user-attachments/assets/f1cf9364-56f1-472d-a7b6-2acbec6b778d" />
