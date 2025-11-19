@@ -8,8 +8,8 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 
 | Membro da Equipe | Cenário de Responsabilidade | Tarefas |
 | ---------------- | --------------------------- | ------- |
-| **Rafael Moreira** | UC002 - Solicita Afiliação  | - Análise do cenário<br>- Identificação das classes candidatas<br> - Criação do protótipo (sequência de telas)<br> - Criação do Diagrama de Classes de Domínio<br> - Criação do Diagrama de Sequencia<br> - Criação do Diagrama de Classes de Projeto<br> - Criação do modelo entidade relacionamento<br> -  Criação do Script de Construção do Banco de dados correspondente ao MER<br> - Criação do vídeo explicativo<br> |
-| **Bruna Maia** | UC003 - Aprova Afiliação    | - Análise do cenário<br> - Identificação das classes candidatas<br>- Criação do protótipo (sequência de telas)<br> - Criação do Diagrama de Classes de Domínio<br> - Criação do Diagrama de Sequencia<br> - Criação do Diagrama de Classes de Projeto<br> - Criação do modelo entidade relacionamento<br> -  Criação do Script de Construção do Banco de dados correspondente ao MER<br> - Criação do vídeo explicativo<br> |
+| **Rafael Moreira** | UC002 - Solicita Afiliação  | - Análise do cenário<br>- Identificação das classes candidatas<br> - Criação do protótipo (sequência de telas)<br> - Criação do Diagrama de Classes de Domínio<br> - Criação do Diagrama de Sequencia<br> - Criação do Diagrama de Classes de Projeto<br> - Criação do modelo entidade relacionamento<br> -  Criação do Script de Construção do Banco de dados correspondente ao MER<br> - Criação do vídeo explicativo<br> - Criação do Diagrama de Sequência Correspondente (colaborativo do cenário UC002)<br> - Criação do vídeo explicativo (para a entrega final, colaborativo do cenário UC002)<br> |
+| **Bruna Maia** | UC003 - Aprova Afiliação    | - Análise do cenário<br> - Identificação das classes candidatas<br>- Criação do protótipo (sequência de telas)<br> - Criação do Diagrama de Classes de Domínio<br> - Criação do Diagrama de Sequencia<br> - Criação do Diagrama de Classes de Projeto<br> - Criação do modelo entidade relacionamento<br> -  Criação do Script de Construção do Banco de dados correspondente ao MER<br> - Criação do vídeo explicativo<br> - Criação do Diagrama de Sequência Correspondente (colaborativo do cenário UC002)<br> - Criação do vídeo explicativo (para a entrega final, colaborativo do cenário UC002)<br> |
 ## Cronograma de Entregas
 
 | Entrega | Atividade | Data de Entrega | OK |
@@ -17,4 +17,5 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 | 1 | Protótipo e Lista de Classes Candidatas Identificadas | 15 de setembro de 2025 | ✅ |
 | 2 | Diagrama de Classes de Domínio | 23 de setembro de 2025 | ✅ |
 | 3 | Diagrama de Sequencia e Diagrama de Classes de Projeto | 25 de outubro de 2025 | ✅ |
-| 4 | Modelo entidade relacionamento e Script de Construção do Banco de dados + Vídeo explocativo | 29 de outubro de 2025 | ✅ |
+| 4 | Modelo entidade relacionamento e Script de Construção do Banco de dados + Vídeo explicativo | 29 de outubro de 2025 | ✅ |
+| 5 | Diagrama de Sequência Correspondente + Vídeo explicativo (Cenário UC002) - Entrega Final | 20 de novembro de 2025 |  |
