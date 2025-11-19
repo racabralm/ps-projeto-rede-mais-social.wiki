@@ -4,6 +4,8 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 ### Clique [aqui](https://youtu.be/68t49rF1zFc) para acessar.
 <img width="994" height="558" alt="Screenshot 2025-10-29 at 8 28 12 PM" src="https://github.com/user-attachments/assets/aabc0ee2-945a-48f2-9452-d609245e4b9a" />
 
+## Vídeo explicativo (Diagrama de Sequência Correspondente)
+
 ## Divisão de Tarefas
 
 | Membro da Equipe | Cenário de Responsabilidade | Tarefas |
