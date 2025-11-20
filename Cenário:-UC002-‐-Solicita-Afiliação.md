@@ -73,110 +73,150 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 ## Script de Construção do Banco de dados
 
 ```sql
--- Script de Construção do Banco de dados correspondente ao MER UC002
--- Sintax de PostgreSQL
+-- Script de Construção do Banco de Dados correspondente ao MER UC002
+-- Sintaxe MySQL 8
 
--- Tabela para PessoaFisica (baseado na hierarquia)
+DROP DATABASE IF EXISTS rede_social_uc002;
+CREATE DATABASE rede_social_uc002;
+USE rede_social_uc002;
+
+-- ===========================
+-- Tabela PessoaFisica
+-- ===========================
 CREATE TABLE PessoaFisica (
-    id SERIAL PRIMARY KEY,
-    cpf VARCHAR(14) UNIQUE NOT NULL, -- CPF deve ser unico e obrigatorio
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cpf VARCHAR(14) UNIQUE NOT NULL,
     nome VARCHAR(255) NOT NULL,
     data_nascimento DATE,
     sexo CHAR(1)
 );
 
--- Tabela para PessoaJuridica (baseado na hierarquia)
+-- ===========================
+-- Tabela PessoaJuridica
+-- ===========================
 CREATE TABLE PessoaJuridica (
-    id SERIAL PRIMARY KEY,
-    cnpj VARCHAR(18) UNIQUE NOT NULL, -- CNPJ deve ser unico e obrigatorio
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cnpj VARCHAR(18) UNIQUE NOT NULL,
     razao_social VARCHAR(255) NOT NULL
 );
 
--- Tabela Candidato (liga-se a PessoaFisica OU PessoaJuridica)
+-- ===========================
+-- Tabela Candidato
+-- ===========================
 CREATE TABLE Candidato (
-    id SERIAL PRIMARY KEY,
-    data DATE NOT NULL DEFAULT CURRENT_DATE, -- data da candidatura, default hoje
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    data DATE NOT NULL DEFAULT (CURRENT_DATE()),
     status VARCHAR(50) NOT NULL,
-    pessoa_fisica_id INT UNIQUE, -- chave estrangeira opcional, mas unica se preenchida
-    pessoa_juridica_id INT UNIQUE, -- chave estrangeira opcional, mas unica se preenchida
-    -- restrição para garantir que apenas um ID de pessoa seja preenchido
+
+    pessoa_fisica_id INT UNIQUE,
+    pessoa_juridica_id INT UNIQUE,
+
     CONSTRAINT chk_tipo_pessoa CHECK (
         (pessoa_fisica_id IS NOT NULL AND pessoa_juridica_id IS NULL) OR
         (pessoa_fisica_id IS NULL AND pessoa_juridica_id IS NOT NULL)
     ),
+
     FOREIGN KEY (pessoa_fisica_id) REFERENCES PessoaFisica(id),
     FOREIGN KEY (pessoa_juridica_id) REFERENCES PessoaJuridica(id)
 );
 
--- Tabela Afiliacao (ligada ao Candidato)
+-- ===========================
+-- Tabela Afiliacao
+-- ===========================
 CREATE TABLE Afiliacao (
-    id SERIAL PRIMARY KEY,
-    data DATE NOT NULL DEFAULT CURRENT_DATE,
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    data DATE NOT NULL DEFAULT (CURRENT_DATE()),
     status VARCHAR(50) NOT NULL,
-    candidato_id INT NOT NULL UNIQUE, -- uma afiliacao por candidato (1:1)
+
+    candidato_id INT NOT NULL UNIQUE,
     FOREIGN KEY (candidato_id) REFERENCES Candidato(id)
 );
 
--- Tabela Perfil (ligado ao Candidato)
+-- ===========================
+-- Tabela Perfil
+-- ===========================
 CREATE TABLE Perfil (
-    id SERIAL PRIMARY KEY,
+    id INT AUTO_INCREMENT PRIMARY KEY,
     descricao TEXT,
-    candidato_id INT NOT NULL UNIQUE, -- em perfil por candidato (1:1)
+
+    candidato_id INT NOT NULL UNIQUE,
     FOREIGN KEY (candidato_id) REFERENCES Candidato(id)
 );
 
--- Tabela Habilidade (ligada ao Perfil)
+-- ===========================
+-- Tabela Habilidade
+-- ===========================
 CREATE TABLE Habilidade (
-    id SERIAL PRIMARY KEY,
-    data DATE, -- pode ser data de aquisicao/registro?
-    status VARCHAR(50), -- status da habilidade
-    nome_habilidade VARCHAR(100) NOT NULL, -- Anome para a habilidade
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    data DATE,
+    status VARCHAR(50),
+    nome_habilidade VARCHAR(100) NOT NULL,
+
     perfil_id INT NOT NULL,
-    FOREIGN KEY (perfil_id) REFERENCES Perfil(id) ON DELETE CASCADE -- se o perfil for deletado, as habilidades somem
+    FOREIGN KEY (perfil_id) REFERENCES Perfil(id)
+        ON DELETE CASCADE
 );
 
--- Tabela Interesse (ligada ao Perfil)
+-- ===========================
+-- Tabela Interesse
+-- ===========================
 CREATE TABLE Interesse (
-    id SERIAL PRIMARY KEY,
-    data DATE, -- data de registro
-    status VARCHAR(50), -- tatus do interesse
-    nome_interesse VARCHAR(100) NOT NULL, -- nome para o interesse
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    data DATE,
+    status VARCHAR(50),
+    nome_interesse VARCHAR(100) NOT NULL,
+
     perfil_id INT NOT NULL,
-    FOREIGN KEY (perfil_id) REFERENCES Perfil(id) ON DELETE CASCADE -- se o perfil for deletado, os interesses somem
+    FOREIGN KEY (perfil_id) REFERENCES Perfil(id)
+        ON DELETE CASCADE
 );
 
+-- ===========================
 -- Tabela Termo
+-- ===========================
 CREATE TABLE Termo (
-    id SERIAL PRIMARY KEY,
+    id INT AUTO_INCREMENT PRIMARY KEY,
     versao VARCHAR(20) NOT NULL,
     texto TEXT NOT NULL,
-    creation_date_time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP -- data/hora da criação do termo
+    creation_date_time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
--- Tabela AceiteTermo (ligada a Afiliacao e Termo)
+-- ===========================
+-- Tabela AceiteTermo
+-- ===========================
 CREATE TABLE AceiteTermo (
-    id SERIAL PRIMARY KEY,
-    data DATE NOT NULL DEFAULT CURRENT_DATE,
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    data DATE NOT NULL DEFAULT (CURRENT_DATE()),
     status VARCHAR(50) NOT NULL,
-    afiliacao_id INT NOT NULL UNIQUE, -- um aceite por afiliacao (1:0..1)
+
+    afiliacao_id INT NOT NULL UNIQUE,
     termo_id INT NOT NULL,
+
     FOREIGN KEY (afiliacao_id) REFERENCES Afiliacao(id),
     FOREIGN KEY (termo_id) REFERENCES Termo(id)
 );
 
--- Tabela ItemTermo (ligada ao AceiteTermo)
+-- ===========================
+-- Tabela ItemTermo
+-- ===========================
 CREATE TABLE ItemTermo (
-    id SERIAL PRIMARY KEY,
+    id INT AUTO_INCREMENT PRIMARY KEY,
     aceite_termo_id INT NOT NULL,
-    descricao_item TEXT, -- exemplo de coluna adicional
-    FOREIGN KEY (aceite_termo_id) REFERENCES AceiteTermo(id) ON DELETE CASCADE -- itens somem se o aceite for deletado
+    descricao_item TEXT,
+
+    FOREIGN KEY (aceite_termo_id) REFERENCES AceiteTermo(id)
+        ON DELETE CASCADE
 );
 
--- Tabela Certidao (ligada a PessoaJuridica)
+-- ===========================
+-- Tabela Certidao
+-- ===========================
 CREATE TABLE Certidao (
-    id SERIAL PRIMARY KEY,
+    id INT AUTO_INCREMENT PRIMARY KEY,
     tipo VARCHAR(100) NOT NULL,
-    arquivo BYTEA, -- tipo BYTEA no PostgreSQL para BLOB
+    arquivo LONGBLOB,
+
     pessoa_juridica_id INT NOT NULL,
     FOREIGN KEY (pessoa_juridica_id) REFERENCES PessoaJuridica(id)
 );
+```
