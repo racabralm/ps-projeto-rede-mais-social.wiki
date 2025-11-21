@@ -20,4 +20,4 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 | 2 | Diagrama de Classes de Domínio | 23 de setembro de 2025 | ✅ |
 | 3 | Diagrama de Sequencia e Diagrama de Classes de Projeto | 25 de outubro de 2025 | ✅ |
 | 4 | Modelo entidade relacionamento e Script de Construção do Banco de dados + Vídeo explicativo | 29 de outubro de 2025 | ✅ |
-| 5 | Diagrama de Sequência Correspondente + Vídeo explicativo (Cenário UC002) - Entrega Final | 20 de novembro de 2025 |  |
+| 5 | Diagrama de Sequência Correspondente + Vídeo explicativo (Cenário UC002) - Entrega Final | 20 de novembro de 2025 | ✅ |
