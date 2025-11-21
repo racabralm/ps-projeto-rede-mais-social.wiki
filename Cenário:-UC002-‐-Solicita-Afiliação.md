@@ -47,7 +47,18 @@ A seguir, a sequência de telas que representa o fluxo de solicitação de afili
 <img width="1440" height="1024" alt="Tela 5 - Mensagem de Validação de E-mail" src="https://github.com/user-attachments/assets/40cae32b-2496-48f5-a01d-9c84393affd2" />
 <img width="1440" height="1024" alt="Tela 6 - Mensagem de Confirmação Final" src="https://github.com/user-attachments/assets/c7f14e5b-d2bd-4fdc-b7dc-bde8ccff880e" />
 
+
+## Protótipo (Sequência de Telas - Revisado)
 ---
+
+**Imagens das Telas:**
+
+![Imagem do WhatsApp de 2025-11-21 à(s) 10 34 26_8f7f0533](https://github.com/user-attachments/assets/b7b97103-ba62-47b2-9557-38fd79f49409)
+![Imagem do WhatsApp de 2025-11-21 à(s) 10 28 15_4bd9f6a4](https://github.com/user-attachments/assets/7e2ad6e1-b54e-4d7d-9220-388621f48394)
+![Imagem do WhatsApp de 2025-11-21 à(s) 10 28 24_897b5968](https://github.com/user-attachments/assets/5a3eafd1-2fe4-4498-8a22-57aa95038b02)
+![Imagem do WhatsApp de 2025-11-21 à(s) 10 28 41_cd624779](https://github.com/user-attachments/assets/6b304287-7854-4385-b65d-cfc2ac44fa89)
+![Imagem do WhatsApp de 2025-11-21 à(s) 10 28 53_5658a96d](https://github.com/user-attachments/assets/e31826d7-323d-4341-8a3e-be0924d75f1a)
+![Imagem do WhatsApp de 2025-11-21 à(s) 10 29 12_05fb1e9f](https://github.com/user-attachments/assets/4902d4eb-44c9-406a-acc7-9c62633172ca)
 
 ## Diagrama de Classes do Cenário
 
