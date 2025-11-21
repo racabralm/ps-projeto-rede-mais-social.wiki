@@ -5,6 +5,8 @@ Esta página detalha o planejamento das entregas e a contribuição individual d
 <img width="994" height="558" alt="Screenshot 2025-10-29 at 8 28 12 PM" src="https://github.com/user-attachments/assets/aabc0ee2-945a-48f2-9452-d609245e4b9a" />
 
 ## Vídeo explicativo (Implementação de um dos Cenários do Caso de Uso - UC002)
+### Clique [aqui](https://youtu.be/PF5hQFtkX4g) para acessar.
+<img width="1437" height="805" alt="Screenshot 2025-11-21 at 6 40 57 PM" src="https://github.com/user-attachments/assets/e5308058-9400-4dd3-b04c-dfb4b74d6526" />
 
 ## Divisão de Tarefas
 
